@@ -1,0 +1,24 @@
+{
+  "name": "w16",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mm22160411173-hub/W13-1222.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/mm22160411173-hub/W13-1222/issues"
+  },
+  "homepage": "https://github.com/mm22160411173-hub/W13-1222#readme",
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.2"
+  }
+}
